@@ -1,0 +1,14 @@
+F:\vscode\csharp-code\bin\Debug\net9.0\csharp-code.exe
+F:\vscode\csharp-code\bin\Debug\net9.0\csharp-code.deps.json
+F:\vscode\csharp-code\bin\Debug\net9.0\csharp-code.runtimeconfig.json
+F:\vscode\csharp-code\bin\Debug\net9.0\csharp-code.dll
+F:\vscode\csharp-code\bin\Debug\net9.0\csharp-code.pdb
+F:\vscode\csharp-code\obj\Debug\net9.0\csharp-code.GeneratedMSBuildEditorConfig.editorconfig
+F:\vscode\csharp-code\obj\Debug\net9.0\csharp-code.AssemblyInfoInputs.cache
+F:\vscode\csharp-code\obj\Debug\net9.0\csharp-code.AssemblyInfo.cs
+F:\vscode\csharp-code\obj\Debug\net9.0\csharp-code.csproj.CoreCompileInputs.cache
+F:\vscode\csharp-code\obj\Debug\net9.0\csharp-code.dll
+F:\vscode\csharp-code\obj\Debug\net9.0\refint\csharp-code.dll
+F:\vscode\csharp-code\obj\Debug\net9.0\csharp-code.pdb
+F:\vscode\csharp-code\obj\Debug\net9.0\csharp-code.genruntimeconfig.cache
+F:\vscode\csharp-code\obj\Debug\net9.0\ref\csharp-code.dll
